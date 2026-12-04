@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://bd8fwrohdp6dq"]
+
+[ext_resource type="Texture2D" uid="uid://bjp3bine7hkdm" path="res://sprites/Map/MapBackground.png" id="1_eknd8"]
+[ext_resource type="Script" uid="uid://b5wu077g8k1l2" path="res://resources/OverworldMap/Scripts/overworld_map.gd" id="1_w30ud"]
+[ext_resource type="PackedScene" uid="uid://itembaruid0" path="res://src/item_bar.tscn" id="3_itembar"]
+
+[node name="OverworldMap" type="Node2D"]
+script = ExtResource("1_w30ud")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 5
+texture_repeat = 2
+position = Vector2(522.0199, 382.5)
+scale = Vector2(3.262375, 3.1875)
+texture = ExtResource("1_eknd8")
+
+[node name="ItemBar" parent="." instance=ExtResource("3_itembar")]

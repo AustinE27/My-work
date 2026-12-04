@@ -1,0 +1,105 @@
+[gd_scene load_steps=10 format=3 uid="uid://d3nf1aavso1of"]
+
+[ext_resource type="Script" uid="uid://sdtbbq0q2nsp" path="res://src/battle.gd" id="1_battle"]
+[ext_resource type="FontFile" uid="uid://bifk888ndek84" path="res://fonts/Dogica Font/TTF/dogica.ttf" id="2_font"]
+[ext_resource type="Texture2D" uid="uid://b6fglciy60lbo" path="res://sprites/Backgrounds/Background_Forest_2.png" id="3_bg"]
+[ext_resource type="PackedScene" uid="uid://itembaruid0" path="res://src/item_bar.tscn" id="5_itembar"]
+
+[sub_resource type="AtlasTexture" id="AT_bg1"]
+atlas = ExtResource("3_bg")
+region = Rect2(0, 0, 320, 240)
+
+[sub_resource type="AtlasTexture" id="AT_bg2"]
+atlas = ExtResource("3_bg")
+region = Rect2(320, 0, 320, 240)
+
+[sub_resource type="AtlasTexture" id="AT_bg3"]
+atlas = ExtResource("3_bg")
+region = Rect2(640, 0, 320, 240)
+
+[sub_resource type="SpriteFrames" id="SF_bg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AT_bg1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_bg2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AT_bg3")
+}],
+"loop": true,
+"name": &"default",
+"speed": 1.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="SB_textbox"]
+bg_color = Color(0.38, 0.34, 0.33, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+
+[node name="Battle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_battle")
+
+[node name="Battlefield" type="Node2D" parent="."]
+
+[node name="Background" type="AnimatedSprite2D" parent="Battlefield"]
+texture_filter = 1
+position = Vector2(160, 120)
+sprite_frames = SubResource("SF_bg")
+
+[node name="TextBox" type="Panel" parent="Battlefield/Background"]
+visible = false
+offset_left = -155.0
+offset_top = -122.0
+offset_right = 144.0
+offset_bottom = -91.0
+theme_override_styles/panel = SubResource("SB_textbox")
+
+[node name="Label" type="Label" parent="Battlefield/Background/TextBox"]
+layout_mode = 0
+offset_left = 2.0
+offset_right = 301.0
+offset_bottom = 31.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 10
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Ticker" type="Label" parent="Battlefield/Background/TextBox"]
+layout_mode = 0
+offset_left = 285.0
+offset_top = 15.0
+offset_right = 301.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 10
+text = ">"
+
+[node name="Party" type="Node2D" parent="Battlefield"]
+
+[node name="Enemies" type="Node2D" parent="Battlefield"]
+
+[node name="Markers" type="Node2D" parent="Battlefield"]
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 5
+
+[node name="ItemBar" parent="." instance=ExtResource("5_itembar")]

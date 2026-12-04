@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Enemy" load_steps=3 format=3 uid="uid://bv420d8nbxjct"]
+
+[ext_resource type="Script" uid="uid://fcawiam6gi8a" path="res://src/Enemy.gd" id="1_3h8ee"]
+[ext_resource type="Texture2D" uid="uid://cucreh6fqh474" path="res://sprites/MiniBosses/JackOLantern_L.png" id="2_fph47"]
+
+[resource]
+script = ExtResource("1_3h8ee")
+id = "JackOLantern"
+name = "Giant Jack O' Lantern"
+texture = ExtResource("2_fph47")
+frame_count = 1
+frame_size = 64
+health = 250
+damage = 30
+defense = 10
+weakness = "placeholder"
+exp_reward = 200
+ai_profile = "random"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Character" load_steps=2 format=3 uid="uid://buvfyt5clxe40"]
+
+[ext_resource type="Script" uid="uid://5dys4nu3b0wx" path="res://src/Character.gd" id="1_pimnm"]
+
+[resource]
+script = ExtResource("1_pimnm")
+id = "ST"
+name = "Swamp Thing"
+health = 175
+damage = 18
+defense = 22
+weakness = "placeholder"
+level = 1
+total_exp = 0
+level_multiplier = 0.6428
+learnset = {
+2: "Bash",
+4: "Cleave",
+6: "Acid Spray",
+10: "Smash"
+}

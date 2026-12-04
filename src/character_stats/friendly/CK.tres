@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Character" load_steps=2 format=3 uid="uid://ck_stats"]
+
+[ext_resource type="Script" uid="uid://5dys4nu3b0wx" path="res://src/Character.gd" id="1_ck"]
+
+[resource]
+script = ExtResource("1_ck")
+id = "CK"
+name = "Chucky"
+health = 120
+damage = 30
+defense = 8
+weakness = "placeholder"
+level = 1
+total_exp = 0
+level_multiplier = 0.6428
+learnset = {
+2: "Stab",
+3: "Rapid Stab",
+5: "Shock",
+9: "Flurry"
+}

@@ -1,0 +1,53 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8muiqc2itkk3"]
+
+[ext_resource type="Script" uid="uid://cn86rocqc0he5" path="res://src/main_menu.gd" id="1_6w7d7"]
+[ext_resource type="Texture2D" uid="uid://3v5sotn43ruw" path="res://sprites/Backgrounds/Background_Forest.png" id="1_bq8pk"]
+[ext_resource type="Theme" uid="uid://rc61q6umsi4t" path="res://resources/Themes/main_menu_theme.tres" id="3_6w7d7"]
+
+[node name="mainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 0
+script = ExtResource("1_6w7d7")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_bq8pk")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+theme = ExtResource("3_6w7d7")
+
+[node name="Play" type="Button" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+text = "Play!"
+autowrap_mode = 3
+
+[node name="Options" type="Button" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+text = "Options"
+
+[node name="Exit" type="Button" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+text = "Exit Game"

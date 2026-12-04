@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Enemy" load_steps=3 format=3 uid="uid://by65f0ioambqq"]
+
+[ext_resource type="Script" uid="uid://fcawiam6gi8a" path="res://src/Enemy.gd" id="1_givb4"]
+[ext_resource type="Texture2D" uid="uid://b0xjynapdsx4g" path="res://sprites/Enemies/Pumpkling.png" id="2_pk"]
+
+[resource]
+script = ExtResource("1_givb4")
+id = "Pumpkling"
+name = "Pumpkling"
+texture = ExtResource("2_pk")
+frame_count = 4
+frame_size = 32
+health = 80
+damage = 18
+defense = 4
+weakness = "placeholder"
+exp_reward = 40
+ai_profile = "random"

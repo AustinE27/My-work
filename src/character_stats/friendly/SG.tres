@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Character" load_steps=2 format=3 uid="uid://sg_stats"]
+
+[ext_resource type="Script" uid="uid://5dys4nu3b0wx" path="res://src/Character.gd" id="1_sg"]
+
+[resource]
+script = ExtResource("1_sg")
+id = "SG"
+name = "Shy Guy"
+health = 130
+damage = 22
+defense = 20
+weakness = "placeholder"
+level = 1
+total_exp = 0
+level_multiplier = 0.6428
+learnset = {
+2: "Bash",
+4: "Scream"
+}

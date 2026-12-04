@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Character" load_steps=2 format=3 uid="uid://bg5tvuubof54m"]
+
+[ext_resource type="Script" uid="uid://5dys4nu3b0wx" path="res://src/Character.gd" id="1_ylkgx"]
+
+[resource]
+script = ExtResource("1_ylkgx")
+id = "JV"
+name = "Jason"
+health = 160
+damage = 25
+defense = 18
+weakness = "placeholder"
+level = 1
+total_exp = 0
+level_multiplier = 0.6428
+learnset = {
+2: "Slash",
+6: "Stalk"
+}

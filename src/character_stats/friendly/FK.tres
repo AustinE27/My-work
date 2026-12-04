@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Character" load_steps=2 format=3 uid="uid://fk_stats"]
+
+[ext_resource type="Script" uid="uid://5dys4nu3b0wx" path="res://src/Character.gd" id="1_fk"]
+
+[resource]
+script = ExtResource("1_fk")
+id = "FK"
+name = "Freddy"
+health = 110
+damage = 35
+defense = 6
+weakness = "placeholder"
+level = 1
+total_exp = 0
+level_multiplier = 0.6428
+learnset = {
+2: "Slash",
+3: "Fire Sling",
+7: "Nightmare"
+}

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dmmq7bi240785"]
+
+[ext_resource type="Script" uid="uid://c7qhw7vb11tgq" path="res://src/event.gd" id="1_g6uf4"]
+[ext_resource type="PackedScene" uid="uid://itembaruid0" path="res://src/item_bar.tscn" id="2_itembar"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_g6uf4")
+
+[node name="ItemBar" parent="." instance=ExtResource("2_itembar")]

@@ -1,0 +1,144 @@
+[gd_scene load_steps=3 format=3 uid="uid://settingsscnuid0"]
+
+[ext_resource type="Script" path="res://src/settings.gd" id="1_settings"]
+[ext_resource type="Texture2D" uid="uid://3v5sotn43ruw" path="res://sprites/Backgrounds/Background_Forest.png" id="2_bg"]
+
+[node name="Settings" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_settings")
+
+[node name="Background" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.55)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Center"]
+layout_mode = 2
+theme_override_constants/separation = 18
+custom_minimum_size = Vector2(560, 0)
+
+[node name="Title" type="Label" parent="Center/VBox"]
+layout_mode = 2
+text = "SETTINGS"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(1, 0.95, 0.75, 1)
+
+[node name="Spacer1" type="Control" parent="Center/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 10)
+
+[node name="ResolutionRow" type="HBoxContainer" parent="Center/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ResolutionLabel" type="Label" parent="Center/VBox/ResolutionRow"]
+layout_mode = 2
+text = "Resolution"
+custom_minimum_size = Vector2(160, 0)
+theme_override_colors/font_color = Color(1, 0.95, 0.85, 1)
+theme_override_font_sizes/font_size = 18
+vertical_alignment = 1
+
+[node name="ResolutionOption" type="OptionButton" parent="Center/VBox/ResolutionRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 32)
+
+[node name="VolumeRow" type="HBoxContainer" parent="Center/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="VolumeLabel" type="Label" parent="Center/VBox/VolumeRow"]
+layout_mode = 2
+text = "Volume"
+custom_minimum_size = Vector2(160, 0)
+theme_override_colors/font_color = Color(1, 0.95, 0.85, 1)
+theme_override_font_sizes/font_size = 18
+vertical_alignment = 1
+
+[node name="VolumeSlider" type="HSlider" parent="Center/VBox/VolumeRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 30)
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 75.0
+
+[node name="VolumeValue" type="Label" parent="Center/VBox/VolumeRow"]
+layout_mode = 2
+text = "75%"
+custom_minimum_size = Vector2(64, 0)
+theme_override_colors/font_color = Color(1, 0.9, 0.6, 1)
+theme_override_font_sizes/font_size = 16
+vertical_alignment = 1
+horizontal_alignment = 2
+
+[node name="DifficultyRow" type="HBoxContainer" parent="Center/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="DifficultyLabel" type="Label" parent="Center/VBox/DifficultyRow"]
+layout_mode = 2
+text = "Difficulty"
+custom_minimum_size = Vector2(160, 0)
+theme_override_colors/font_color = Color(1, 0.95, 0.85, 1)
+theme_override_font_sizes/font_size = 18
+vertical_alignment = 1
+
+[node name="DifficultySlider" type="HSlider" parent="Center/VBox/DifficultyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 30)
+min_value = 0.0
+max_value = 3.0
+step = 1.0
+value = 1.0
+
+[node name="DifficultyValue" type="Label" parent="Center/VBox/DifficultyRow"]
+layout_mode = 2
+text = "Normal"
+custom_minimum_size = Vector2(84, 0)
+theme_override_colors/font_color = Color(1, 0.9, 0.6, 1)
+theme_override_font_sizes/font_size = 16
+vertical_alignment = 1
+horizontal_alignment = 2
+
+[node name="Spacer2" type="Control" parent="Center/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 16)
+
+[node name="BackButton" type="Button" parent="Center/VBox"]
+layout_mode = 2
+text = "Back"
+custom_minimum_size = Vector2(0, 44)
